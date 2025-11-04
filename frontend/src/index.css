@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+body::-webkit-scrollbar {
+  display: none;
+}
+
+@layer base {
+  body {
+    @apply overflow-x-hidden scroll-smooth bg-gray-100 text-gray-900 font-mono;
+  }
+}
+
+@layer components {
+  nav {
+    @apply flex justify-between items-center gap-5 px-5 md:px-10 lg:px-15;
+    a {
+      @apply p-2 flex gap-2 items-center text-lg md:text-xl lg:text-2xl;
+      img {
+        @apply w-5 md:w-10;
+      }
+      span {
+        @apply bg-linear-to-r from-orange-400 to-orange-600 bg-clip-text text-transparent;
+      }
+    }
+  }
+}
