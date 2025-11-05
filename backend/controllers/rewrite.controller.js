@@ -14,7 +14,7 @@ const rewrite = async (req, res) => {
         message: 'Paste some text to summerize',
       });
     }
-    const prompt = `Think yourself as a professional native writer and want to rewrite paragraph into professtional and full correct by grammer, in that case rewrite this paragraph : \n\n \`\`\`\n ${paragraph} \n\`\`\` `;
+    const prompt = `Think yourself as a professional native writer and want to rewrite paragraph into professional language and don't miss any information in that with perfect grammer , in that case rewrite this paragraph : \n\n \`\`\`\n ${paragraph} \n\`\`\` `;
     const response = await ai.models.generateContent({
       model: 'gemini-2.5-flash',
       contents: prompt,
